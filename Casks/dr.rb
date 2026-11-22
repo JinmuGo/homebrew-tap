@@ -6,25 +6,25 @@ cask "dr" do
     end
   end
 
-  version "0.1.10"
+  version "0.1.11"
 
   on_macos do
     on_arm do
-      sha256 "66a89fa07f00bab8a61d39fce2d7685bd26bc148c69b5f9bc2daa617934aa40b"
+      sha256 "740bdc35783259b8b78fee585ec7f670e80a158760dec7b388ed7624ce933730"
       url "https://github.com/JinmuGo/dr/releases/download/v#{version}/dr_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0b529c730f962c986828870c23854666860b309ac872d6d69f29e0f57cdc0d21"
+      sha256 "866ae4d3224f87e11c487ddd425aac9d1979be61860666e51a72dba83f812653"
       url "https://github.com/JinmuGo/dr/releases/download/v#{version}/dr_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d6ddb4e1c82d0c5782375cbfc1160008cae20a3a74d222aaea824a0106078f8a"
+      sha256 "20a5bef5d27f569a93f867237ee60c0d51bcb0f5e31a8bb1df07df7c52986613"
       url "https://github.com/JinmuGo/dr/releases/download/v#{version}/dr_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "18809193835c8636a6f550e3e583f4564e839276ffb9c8d14388997043422956"
+      sha256 "13e2de676718b6ea7b7d245e5a6b5ab0cf173127dfc63b60f8e008a6154d43d8"
       url "https://github.com/JinmuGo/dr/releases/download/v#{version}/dr_Linux_x86_64.tar.gz"
     end
   end
